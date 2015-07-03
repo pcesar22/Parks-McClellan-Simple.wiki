@@ -1,6 +1,6 @@
 # Parks-McClellan-Simple
 
-## What it is
+## Introduction
 Simple Parks-McClellan equiripple filter design based around the "firpm" function in MATLAB.
 This program illustrates the design procedure of a simple FIR equiripple design. Specify the normalized frequencies you want to limit, specify the tolerance, and the script will run and plot the results of your design.
  
